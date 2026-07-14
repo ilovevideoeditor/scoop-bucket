@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "description": "Render videos from VideoJSON specs in your terminal or CI",
+  "homepage": "https://ilovevideoeditor.com",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/ilovevideoeditor/cli/releases/download/v1.0.0/ilovevideoeditor-windows-x64.exe#/ilovevideoeditor.exe",
+      "hash": "sha256:fbc2abb9f5273d968e5f072d8d2fd7d54f77fffcc475072119762fd46c1d515f"
+    }
+  },
+  "bin": "ilovevideoeditor.exe",
+  "checkver": {
+    "github": "https://github.com/ilovevideoeditor/cli",
+    "re": "releases/tag/v([\\d.]+)"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/ilovevideoeditor/cli/releases/download/v$version/ilovevideoeditor-windows-x64.exe#/ilovevideoeditor.exe"
+      }
+    },
+    "hash": {
+      "url": "https://github.com/ilovevideoeditor/cli/releases/download/v$version/ilovevideoeditor-windows-x64.exe.sha256"
+    }
+  }
+}
